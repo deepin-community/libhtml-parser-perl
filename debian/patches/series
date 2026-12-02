@@ -1,1 +1,2 @@
 debian_examples_location.patch
+Fix-heap-use-after-free-in-_decode_entities-CVE-2026.patch
